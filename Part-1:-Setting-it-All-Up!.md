@@ -6,14 +6,16 @@ This guide will only be showing how to get a simple sample weapon mod without go
 
 Below are the resources that I will be using in this guide, I will explain why I use them and what their purpose is more in-depth later on in the guide.
 
+**BE SURE TO DOWNLOAD THIS REPO'S FILES AS THEY WILL BE REQUIRED IN THIS GUIDE!**
+
 **Resources used in this guide**
 1. Unity Editor (version specific to the game, I will get into this later)
 2. A code editing program (One used is Visual Studio)
 3. BepInEx (TABS mod loader)
-3. AssetBundles building code (one will be provided)
-4. AssetBundles loading code, and mod template for loading our modded stuff in (one will be provided)
+3. AssetBundles building code (`Bundler.cs` located in this repo under the editor folder)
+4. AssetBundles loading code, and mod template for loading our modded stuff in (Repo files `Main.cs`, `TME.cs`, `Loader.cs`)
 5. ThunderKit (this is for loading TABS code into Unity, and while you can do this without it, it just makes it straightforward), 
-6. Sample weapon assets (this will be a provided file for examples of what some end results would be)
+6. Sample weapon assets (`crusadersword-TME.unitypackage`) (Thanks to BD for providing this asset!)
 
 # **Section 1: Installing VS/Unity**
 
@@ -143,3 +145,41 @@ Right click into the folder where you just placed that script, and click `create
 Once you've done this, you should have a new button under the `Assets` bar on the top, at the very bottom `Build AssetBundles`, 
 **Don't bother clicking this just yet, because we need to assign the object we want to actually want to bundle first**
 
+![](https://i.imgur.com/3qPzbyB.png)
+
+To mark an asset for assetbundling, we're going to need to navigate to one. And for that matter have one to mark.
+Navigate back to our crusader sword at `Assets\TABSModdingEssentials\Samples\Prefabs` select it to where it highlights blue and press (ctrl + d)
+this will create a duplicate asset that we can modify and bundle. 
+Name it whatever you want to begin with
+
+Now that we have created a clone of our example, we need to make its GUID unique before marking it to be bundled. 
+Otherwise it would conflict with other users who happen to have the same id. 
+
+To do this we need to double click it to open its prefab, then scroll on the right side until you see `Weapon Item` 
+navigate through `Entity-> GUID -> ID` and input a random number roughly as long as the one already there. (Not too long or it will error)
+
+![](https://i.imgur.com/ywsOWxS.png)
+
+Hopefully the number is long enough to not conflict with anyone's asset, however it is not impossible. 
+If there is ever an error with same key being added in the dictionary, try putting another number here. 
+
+Ideally this number would be generated everytime this script is added, however it unfortunately does not, so you **HAVE TO CHANGE THIS NUMBER** on every new **weapon, projectile, unit, faction, etc** that you make to be completely unique to their asset
+
+Now that we've ensured the asset will be unique and will load properly later on, we can finally mark this prefab to be bundled!
+
+Click on the prefab we just adjusted the ID on where it is highlighted blue, upon doing so you should see an option called "AssetBundle" on the bottom right side with a preview of the asset
+
+![](https://i.imgur.com/MQlom1x.png)
+
+click where it says "none" and click "new" and type in the name you want your assetbundle to be
+once you've done that it should have the name you've put as its assetbundle, this marks our bundler to bundle this as an asset
+
+![](https://i.imgur.com/jyIJb2B.png)
+
+Now you can select  the `Assets` bar on the top, at the very bottom `Build AssetBundles` and press that button
+in our Assets/AssetBundler folder you will see 4 new objects 
+the one with our modded object is the one with its name, and is completely blank
+
+![](https://i.imgur.com/9FXkfAp.png)
+
+This is needed in the next section in the guide where we use said asset to import into the game via our mod. This is basically the file that contains the models, materials, and settings for our weapon.
