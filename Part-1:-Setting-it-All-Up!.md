@@ -249,7 +249,7 @@ Before we can launch the game and therefore our mod, we need to create a folder 
 In the `BepInEx->Plugins` folder, create a folder named `TMEBundles` (this can be changed in the template code if necessary)
 Open the folder you just created, as we will be placing a file there.
 
-Navigate to `Assets->AssetBundler` in your editor and locate the file we created earlier in #p1-s2-c
+Navigate to `Assets->AssetBundler` in your editor and locate the file we created earlier in the assetbundle sub-section
 
 ![](https://i.imgur.com/iy4xIbs.png)
 
