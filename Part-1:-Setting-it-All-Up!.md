@@ -123,3 +123,23 @@ From here you should see all of the scripts and settings associated with the swo
 if you select `CrusaderSword` you should see `MeleeWeapon` this is one of the main scripts used for editing the melee weapon. Feel free to poke around and look at the settings for this sample object. I recommend not changing anything on this sample asset, and later creating a duplicate of it first. (If you ever mess it up you can delete it and re-import) I will go more in-depth on this process later on. For now feel free to see whats possible.
 
 ![](https://i.imgur.com/tFzOTDk.png)
+
+## **Sub-Section C: AssetBundles**
+
+AssetBundles are Unity's way of exporting assets out of the Unity Editor, and importing assets into the game. First we need to setup the export portion from within our project, and later I'll give you some code that will automatically import and sort the assets into the game.
+
+First we're going to want to make a folder for our AssetBundles to be exported in. This folder is specific to a script I'm going to give, so please create "AssetBundler" in Assets. This is done by right clicking `Assets` and clicking create->Folder, then name it `AssetBundler` exactly.
+
+![](https://i.imgur.com/Wze8nJK.png)
+
+Now we're going to import and get the script that actually doing the assetbundling! I recommend placing this script in the folder where you intend to make all of your scripts. For me I'm going to place it into TABSModdingEssentials.
+
+Right click the folder you're going to do so with and click show in explorer (this will pop up the location of the folder, be sure to open the folder itself)
+
+Next place the file you downloaded from this repo inside of the folder `Editor` called `Bundler.cs` into the folder you just opened up from your project.
+
+Now due to the way we're loading the game's code we're going to need to add an extra item to make the code pop-up in our editor
+Right click into the folder where you just placed that script, and click `create->Assembly Definition` and then name it whatever you want
+Once you've done this, you should have a new button under the `Assets` bar on the top, at the very bottom `Build AssetBundles`, 
+**Don't bother clicking this just yet, because we need to assign the object we want to actually want to bundle first**
+
