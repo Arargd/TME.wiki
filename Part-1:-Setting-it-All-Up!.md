@@ -270,6 +270,6 @@ The assetbundle file is basically exporting your Editor changes so that the mod 
 
 Another feature, `hotbundles`, make it so you can keep the game open as you do this. After replacing the file in `TMEBundles` while in game you can press `F9` and it will update the assets to have the changes. However, you will need to respawn units holding said objects, and this breaks the Unit Creator until you restart the game.
 
-### The End!
+# The End!
 And so, now you've gone from `Nothing -> Making custom weapons! `
 If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
