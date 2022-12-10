@@ -116,7 +116,7 @@ If it works as intended when you right click in the bottom bar (like we did earl
 In this section I'll be very quickly glossing over importing the samples and looking at them, I will be doing a more in-depth portion later in the guide
 (And for right now its just the one sword, I will add more as I learn and add more things to the guide) (Thanks BD for providing the sword)
 
-First you're going to want to download #part1-info's zip file if you haven't. Inside of it is a file called `crusadersword-TME.unitypackage`, you should be able to double click it while your project is open, and it will show an option to import the asset. It will create several folder paths for storing the sample. 
+First you're going to want to download this repo's files if you haven't. Inside of it is a file called `crusadersword-TME.unitypackage` (a custom weapon example), you should be able to double click it while your project is open, and it will show an option to import the asset. It will create several folder paths for storing the sample. 
 
 Navigate to `Assets->TABSModdingEssentials->Samples->Prefabs` and open `CrusaderSword`
 
