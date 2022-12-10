@@ -183,3 +183,93 @@ the one with our modded object is the one with its name, and is completely blank
 ![](https://i.imgur.com/9FXkfAp.png)
 
 This is needed in the next section in the guide where we use said asset to import into the game via our mod. This is basically the file that contains the models, materials, and settings for our weapon.
+
+
+# **Section 3: Creating our mod and loading it into the game!**
+
+This is the final section for setup, it will show you the steps for creating the mod file itself and will provide a template that has many useful features
+
+This portion is specifically for Visual Studio 2022, if you're using a different code editor you may have to research which projects specifically, but the code I provide should work regardless
+
+First open up Visual Studio then `Create New Project -> Class Library`
+
+![](https://i.imgur.com/CUhmatA.png)
+
+Next it will ask for your Project Name, input the name you wish mod to be. **This will also be the name of the file you get upon building the code, so choose wisely its annoying to change**
+
+Click next -> Under framework click the dropdown and select `.NET Standard 2.0 -> Create`
+you should get an empty project with a simple `Class1` file, go ahead and right click `Class1.cs` on the right side under the solution explorer and click `Delete`
+
+![](https://i.imgur.com/ehYBJt4.png)
+
+From here you're going to want to utilize the 3 files, `Main.cs, Loader.cs, and TME.cs` from this repo's files.
+
+After downloading these, right click the side where we just deleted Class1 and click `add -> existing item` and then click on the three template files and add them
+(you can hold shift and select all three to add them all at once)
+
+you should get a load of red errors on the bottom, this is normal because we haven't setup our references just yet, before we do that. Let's fill out some of the spaces that have INSERT before them. Select each .cs file by double clicking on them on the right bar and find each place that says  `namespace PROJECTNAMEHERE`
+
+replace `PROJECTNAMEHERE` with your project name you made earlier, for my example its `CoolTABSMod`
+The second thing you need to replace is `INSERTMODNAME` located once in `Main.cs`, and 4 times in `Loader.cs`
+replace this to a unique mod name and this should cover all of our insert names
+
+Now we can move onto fixing our reference errors, part of this comes from BepInEx and part from TABS. First we will fix our BepInEx references
+You will need to download [BepInEx](https://github.com/BepInEx/BepInEx/releases)and have it setup to one load our mod later, and two for getting the dll references to fix them
+
+**Be sure to download BepInEx v5.4.21!**
+
+After downloading BepInEx, if you haven't got these files located in your TABS folder with the `TotallyAccurateBattleSimulator.exe` place the files `doorstop_config.ini`, `winhttp.dll`, and folder `BepInEx` in the same folder as the .exe
+
+![](https://i.imgur.com/lagcjbV.png)
+
+Now we can reference BepInEx in our project by right clicking on the dependencies on the right side, and clicking `Add Project Reference`
+
+![](https://i.imgur.com/RN0Du5K.png)
+
+Click `Browse` navigate to that BepInEx folder we just placed next to the .exe, open it, open the folder named `core` and select `"MonoMod.Utils.dll" "0Harmony.dll" "BepInEx.dll" "Mono.Cecil.dll" "Mono.Cecil.Mdb.dll" "Mono.Cecil.Pdb.dll" "Mono.Cecil.Rocks.dll" "MonoMod.RuntimeDetour.dll" ` and click add. (I recommend holding down ctrl to be able to select each dll and add them all at once instead of over and over)
+
+Now we need to reference our Unity/TABS scripts. Do the same as before and `Add Project Reference` but this time navigate to where our TABS .exe is, then `TotallyAccurateBattleSimulator_Data` -> `Managed`
+Add the following `Assembly-CSharp.dll, UnityEngine.dll, UnityEngine.CoreModule.dll, UnityEngine.AssetBundleModule, UnityEngine.InputLegacyModule.dll, Sirenix.Serialization.dll`
+
+From here we're going to build the project to ensure that there are no-errors. 
+To do so click `Build -> Build solution` (Ctrl + Shift + b for shortcut)
+
+![](https://i.imgur.com/TYS27RX.png)
+
+it should tell you where the file is outputted below with 
+`========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========`
+Though I recommend right clicking the `Solution` (on the right) -> `Open Folder in File Explorer`
+
+![](https://i.imgur.com/enHj5ll.png)
+
+Navigate through these folders, the ones in parenthesis being specific to your project. `bin -> debug -> netstandard2.0 -> (projectnamedfolder) -> (projectnamedfile).dll`
+Place this file in `BepInEx->plugins` from the BepInEx folder from earlier.
+
+Before we can launch the game and therefore our mod, we need to create a folder and store our Assetbundle file in it.
+In the `BepInEx->Plugins` folder, create a folder named `TMEBundles` (this can be changed in the template code if necessary)
+Open the folder you just created, as we will be placing a file there.
+
+Navigate to `Assets->AssetBundler` in your editor and locate the file we created earlier in #p1-s2-c
+
+![](https://i.imgur.com/iy4xIbs.png)
+
+Right click the file and click `Show In Explorer` copy only the file with the custom name (Not AssetBundler or any file that has .manifest as a file extension)
+And paste it into the folder `TMEBundles` we made in `BepInEx->plugins`
+
+You may now launch the game and view the weapon in the `Unit Creator`, you will notice you launch into the `simulation map` directly if you loaded correctly. 
+This can be toggled in `Main.cs`.
+
+## Notes about making changes, and features of TME
+
+You can make as many changes at a time in the Editor as you want, however when you are done with the editor changes, you need to build the assetbundles each time in order to see the changes in game.
+
+First you're going to need to build the assetbundles (by  `Assets -> Build AssetBundles`). 
+From there you need to again copy and paste the file from  `Assets/AssetBundler` (when it is updated, this takes a few moments to happen) into `TMEBundles`
+
+The assetbundle file is basically exporting your Editor changes so that the mod you made can import them. So this is a required process to load your changes into the game.
+
+Another feature, `hotbundles`, make it so you can keep the game open as you do this. After replacing the file in `TMEBundles` while in game you can press `F9` and it will update the assets to have the changes. However, you will need to respawn units holding said objects, and this breaks the Unit Creator until you restart the game.
+
+### The End!
+And so, now you've gone from `Nothing -> Making custom weapons! `
+If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
