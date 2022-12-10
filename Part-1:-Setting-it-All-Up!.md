@@ -268,7 +268,9 @@ From there you need to again copy and paste the file from  `Assets/AssetBundler`
 
 The assetbundle file is basically exporting your Editor changes so that the mod you made can import them. So this is a required process to load your changes into the game.
 
-Another feature, `hotbundles`, make it so you can keep the game open as you do this. After replacing the file in `TMEBundles` while in game you can press `F9` and it will update the assets to have the changes. However, you will need to respawn units holding said objects, and this breaks the Unit Creator until you restart the game.
+One of the main features `quickboot`, which is togglable in `Main.cs` by accessing `TME.quickboot`, this feature quickly boots past all of intro scenes directly into the flat simulation map, to aid load times. This is a script from MidnightCow that I adjusted to work for runtime environments like our mod! It is recommended that you disable quick-boot by setting the value to false when you decide to publish the mod to a place like our Thunderstore as its intended only for development of the mod.
+
+Another feature, `hotbundles`, which is also toggable in `Main.cs` from `TME.hotbundles` makes it so you can keep the game open as you replace or update your Assetbundles. After replacing the file in `TMEBundles` while in game you can press `F9` and it will update the assets to have the changes. However, you will need to respawn units holding said objects, and this breaks the Unit Creator until you restart the game. It also recommended to set this value is set to false when you publish the final mod, as it is also a development/debug feature only meant for use during development.
 
 # The End!
 And so, now you've gone from `Nothing -> Loading Custom Content! `
