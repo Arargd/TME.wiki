@@ -237,7 +237,9 @@ To do so click `Build -> Build solution` (Ctrl + Shift + b for shortcut)
 ![](https://i.imgur.com/TYS27RX.png)
 
 it should tell you where the file is outputted below with 
+
 `========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========`
+
 Though I recommend right clicking the `Solution` (on the right) -> `Open Folder in File Explorer`
 
 ![](https://i.imgur.com/enHj5ll.png)
