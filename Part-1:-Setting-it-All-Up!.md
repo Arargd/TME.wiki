@@ -63,7 +63,7 @@ For me it was this, I click the Unity Hub button, and voila it starts installing
 
 Now that we have gotten our precursors setup for the Unity Project, we can began making and setting it up.
 
-We're going to navigate to `Projects` in our Unity Hub (on the left hand side), from here you should see a `blue button` on the right that says `new`, and a `dropdown arrow` to its right. Click the dropdown arrow and select the version you downloaded for **TABS** if it exists.
+We're going to navigate to `Projects` in our Unity Hub (on the left hand side), from here you should see a blue button on the right that says `new`, and a `dropdown arrow` to its right. Click the dropdown arrow and select the version you downloaded for **TABS** if it exists.
 
 if for some reason the dropdown arrow doesn't exist, and you're certain you downloaded the correct version, then clicking **new** should work. (If you don't have the right version it will mess with ThunderKit and other issues will pop-up)
 
@@ -88,25 +88,26 @@ First, right click `Packages` and then click `show in folder`
 
 ![](https://i.imgur.com/cmmnaWB.png)
 
-Open the packages folder, and then right click the manifest.json file and edit with notepad/equivalent text editor. Copy and paste `"com.passivepicasso.thunderkit":"https://github.com/PassivePicasso/ThunderKit.git",` to the top-line of the editor
+Open the packages folder, and then right click the `manifest.json` file and edit with notepad/equivalent text editor. Copy and paste `"com.passivepicasso.thunderkit":"https://github.com/PassivePicasso/ThunderKit.git",` to the top-line of the editor
 
 ![](https://i.imgur.com/0OSkkSa.png)
 
 Save the file, and click back onto Unity (it should start loading thunderkit in)
-You should get a ThunderKit window to pop up, select the ThunderKit settings on the left side and click browse
+A ThunderKit window should pop up, select `ThunderKit Settings` on the left side and click `Browse`
 
 ![](https://i.imgur.com/Qumfo8I.png)
 
-Navigate to the TABS game folder with the TABS .exe file again. I recommend opening the location via steam and then pasting it into the top bar to navigate it the fastest. Select `TotallyAccurateBattleSimulator.exe` and click `Open`. The program should fill out the details, and if for whatever reason it doesn't you can fill out the details manually.
+Navigate to the TABS game folder with the TABS .exe file again. I recommend opening the location via steam and then pasting it into the top bar of your file explorer. Select `TotallyAccurateBattleSimulator.exe` and click `Open`. The program should fill out the details as shown in the image below (the file path is specific to your installation of TABS), and if for whatever reason it doesn't you can fill out the details manually.
 
 Next you want to click `Import`
 
 ![](https://i.imgur.com/uuUMf1K.png)
 
 Now the project will begin loading all of the required files and you will have TABS code directly in the editor project!
-If you encounter any errors with duplicate files, something along the lines of "there are multiple precompiled assemblies" you may want to reinstall **TABS** to erase any weird files that got moved around. Now personally I got an error with `Cinemachine` however it didn't affect anything and so you can safely ignore it.
+If you encounter any errors with duplicate files, something along the lines of *"there are multiple precompiled assemblies"* you may want to reinstall **TABS** to erase any weird files that got moved around. If you get an error with `Cinemachine` you can safely ignore it. 
 
-If it works as intended when you right click in the bottom bar (like we did earlier), and click create, you should see a boat load of new menus.
+If it works as intended when you right click in the bottom bar (like we did earlier), and click create, you should see a lot of new menus.
+
 
 ![](https://i.imgur.com/RntVK4P.png)
 
@@ -122,7 +123,9 @@ Navigate to `Assets->TABSModdingEssentials->Samples->Prefabs` and open `Crusader
 
 From here you should see all of the scripts and settings associated with the sword. This is the heart of the content and of the modding this way.
 
-if you select `CrusaderSword` you should see `MeleeWeapon` this is one of the main scripts used for editing the melee weapon. Feel free to poke around and look at the settings for this sample object. I recommend not changing anything on this sample asset, and later creating a duplicate of it first. (If you ever mess it up you can delete it and re-import) I will go more in-depth on this process later on. For now feel free to see whats possible.
+if you select `CrusaderSword` you should see `MeleeWeapon` this is one of the main scripts used for editing the melee weapon. Feel free to poke around and look at the settings for this sample object. I recommend not changing anything on this sample asset, and rather creating a duplicate of it first. (If you ever mess the sample asset up you can delete it and re-import) There are lots of settings and things you can mess with now that we have scripts enabled. You can also use the UnityEditor for all sorts of things such as custom models, materials, particle systems, and more. 
+
+I will go more in-depth on this process later on. For now feel free to see whats possible.
 
 ![](https://i.imgur.com/tFzOTDk.png)
 
