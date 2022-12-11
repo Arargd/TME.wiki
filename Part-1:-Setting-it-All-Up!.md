@@ -137,7 +137,7 @@ First place the file you downloaded from this repo named `Bundler.cs` (its insid
 
 I just placed this file in TABSModdingEssentials, but you may have a specific folder you'd like instead. 
 
-![](https://i.imgur.com/DGXSjO3.png)
+![](https://i.imgur.com/gmoINQd.png)
 
 Next we're going to want to make a folder for our AssetBundles to be exported in. This folder is specific to the script we just imported, so please create "AssetBundler" in Assets. This is done by right clicking `Assets` and clicking create->Folder, then name it `AssetBundler` exactly. We can leave this folder alone/empty for now.
 
@@ -216,8 +216,9 @@ replace `PROJECTNAMEHERE` with your project name you made earlier, for my exampl
 The second thing you need to replace is `INSERTMODNAME` located once in `Main.cs`, and 4 times in `Loader.cs`
 replace this to a unique mod name and this should cover all of our insert names
 
-Now we can move onto fixing our reference errors, part of this comes from BepInEx and part from TABS. First we will fix our BepInEx references
-You will need to download [BepInEx](https://github.com/BepInEx/BepInEx/releases)and have it setup to one load our mod later, and two for getting the dll references to fix them
+Now we can move onto fixing our reference errors, part of this comes from BepInEx and part from TABS. 
+First we will fix our BepInEx references.
+You will need to download [BepInEx](https://github.com/BepInEx/BepInEx/releases) and have it setup to load our mod later and for fixing our reference errors that we currently have.
 
 **Be sure to download BepInEx v5.4.21!**
 
