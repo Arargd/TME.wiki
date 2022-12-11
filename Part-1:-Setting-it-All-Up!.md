@@ -141,7 +141,7 @@ Now we're going to import and get the script that actually doing the assetbundli
 
 Right click the folder you're going to do so with and click show in explorer (this will pop up the location of the folder, be sure to open the folder itself)
 
-Next place the file you downloaded from this repo inside of the folder `Editor` called `Bundler.cs` into the folder you just opened up from your project.
+Next place the file you downloaded from this repo named `Bundler.cs` (its inside of the folder called Editor). You'll want to place `Bundler.cs` in the folder of your Unity project where you intend to place all of your scripts, no particular location is necessary.
 
 Now due to the way we're loading the game's code we're going to need to add an extra item to make the code pop-up in our editor
 Right click into the folder where you just placed that script, and click `create->Assembly Definition` and then name it whatever you want
