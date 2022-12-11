@@ -140,7 +140,7 @@ Next we're going to want to make a folder for our AssetBundles to be exported in
 ![](https://i.imgur.com/Wze8nJK.png)
 
 Navigate back to the folder where you placed your `Bundler.cs` file. 
-Right click in said folder, and click `create->Assembly Definition` and then name it whatever you want
+Right click in said folder, and click `create->Assembly Definition` and then name it whatever you want.
 Once you've done this, you should have a new button under the `Assets` bar on the top, at the very bottom `Build AssetBundles`, 
 **Don't bother clicking this just yet, because we need to assign the object we want to actually want to bundle first**
 
