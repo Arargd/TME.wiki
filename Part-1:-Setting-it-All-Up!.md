@@ -133,7 +133,11 @@ I will go more in-depth on this process later on. For now feel free to see whats
 
 AssetBundles are Unity's way of exporting assets out of the Unity Editor, and importing assets into the game. First we need to setup the export portion from within our project, and later I'll give you some code that will automatically import and sort the assets into the game.
 
-First place the file you downloaded from this repo named `Bundler.cs` (its inside of the folder called Editor). You'll want to place `Bundler.cs` in the folder of your Unity project where you intend to place all of your scripts, no particular location is necessary.
+First place the file you downloaded from this repo named `Bundler.cs` (its inside of the folder called Editor). You'll want to place `Bundler.cs` in the folder of your Unity project where you intend to place all of your scripts, no particular location is necessary. 
+
+I just placed this file in TABSModdingEssentials, but you may have a specific folder you'd like instead. 
+
+![](https://i.imgur.com/DGXSjO3.png)
 
 Next we're going to want to make a folder for our AssetBundles to be exported in. This folder is specific to the script we just imported, so please create "AssetBundler" in Assets. This is done by right clicking `Assets` and clicking create->Folder, then name it `AssetBundler` exactly. We can leave this folder alone/empty for now.
 
