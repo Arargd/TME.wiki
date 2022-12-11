@@ -253,13 +253,13 @@ Place this file in `BepInEx->plugins` from the BepInEx folder from earlier.
 
 Before we can launch the game and therefore our mod, we need to create a folder and store our Assetbundle file in it.
 In the `BepInEx->Plugins` folder, create a folder named `TMEBundles` (this can be changed in the template code if necessary)
-Open the folder you just created, as we will be placing a file there.
+Open the folder `TMEBundles`, as we will be placing a file there.
 
-Navigate to `Assets->AssetBundler` in your editor and locate the file we created earlier in the assetbundle sub-section
+Navigate to `Assets->AssetBundler` in your editor and locate the file we created earlier in the assetbundle sub-section 
 
 ![](https://i.imgur.com/iy4xIbs.png)
 
-Right click the file and click `Show In Explorer` copy only the file with the custom name (Not AssetBundler or any file that has .manifest as a file extension)
+Right click the file and click `Show In Explorer` copy only the file with the custom name (Not the file named AssetBundler or any file that has .manifest as a file extension)
 And paste it into the folder `TMEBundles` we made in `BepInEx->plugins`
 
 You may now launch the game and view the weapon in the `Unit Creator`, you will notice you launch into the `simulation map` directly if you loaded correctly. 
