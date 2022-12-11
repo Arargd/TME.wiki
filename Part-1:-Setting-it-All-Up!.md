@@ -133,18 +133,14 @@ I will go more in-depth on this process later on. For now feel free to see whats
 
 AssetBundles are Unity's way of exporting assets out of the Unity Editor, and importing assets into the game. First we need to setup the export portion from within our project, and later I'll give you some code that will automatically import and sort the assets into the game.
 
-First we're going to want to make a folder for our AssetBundles to be exported in. This folder is specific to a script I'm going to give, so please create "AssetBundler" in Assets. This is done by right clicking `Assets` and clicking create->Folder, then name it `AssetBundler` exactly.
+First place the file you downloaded from this repo named `Bundler.cs` (its inside of the folder called Editor). You'll want to place `Bundler.cs` in the folder of your Unity project where you intend to place all of your scripts, no particular location is necessary.
+
+Next we're going to want to make a folder for our AssetBundles to be exported in. This folder is specific to the script we just imported, so please create "AssetBundler" in Assets. This is done by right clicking `Assets` and clicking create->Folder, then name it `AssetBundler` exactly. We can leave this folder alone/empty for now.
 
 ![](https://i.imgur.com/Wze8nJK.png)
 
-Now we're going to import and get the script that actually doing the assetbundling! I recommend placing this script in the folder where you intend to make all of your scripts. For me I'm going to place it into TABSModdingEssentials.
-
-Right click the folder you're going to do so with and click show in explorer (this will pop up the location of the folder, be sure to open the folder itself)
-
-Next place the file you downloaded from this repo named `Bundler.cs` (its inside of the folder called Editor). You'll want to place `Bundler.cs` in the folder of your Unity project where you intend to place all of your scripts, no particular location is necessary.
-
-Now due to the way we're loading the game's code we're going to need to add an extra item to make the code pop-up in our editor
-Right click into the folder where you just placed that script, and click `create->Assembly Definition` and then name it whatever you want
+Navigate back to the folder where you placed your `Bundler.cs` file. 
+Right click in said folder, and click `create->Assembly Definition` and then name it whatever you want
 Once you've done this, you should have a new button under the `Assets` bar on the top, at the very bottom `Build AssetBundles`, 
 **Don't bother clicking this just yet, because we need to assign the object we want to actually want to bundle first**
 
