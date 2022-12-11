@@ -259,7 +259,7 @@ Navigate to `Assets->AssetBundler` in your editor and locate the file we created
 
 ![](https://i.imgur.com/iy4xIbs.png)
 
-Right click the file and click `Show In Explorer` copy only the file with the custom name (Not the file named AssetBundler or any file that has .manifest as a file extension)
+Right click the file and click `Show In Explorer` copy only the file with the custom name (Not the file named AssetBundler or any file that has .manifest as a file extension) This should be only `1 file` of the 4.
 And paste it into the folder `TMEBundles` we made in `BepInEx->plugins`
 
 You may now launch the game and view the weapon in the `Unit Creator`, you will notice you launch into the `simulation map` directly if you loaded correctly. 
