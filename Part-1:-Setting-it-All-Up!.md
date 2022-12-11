@@ -200,7 +200,7 @@ First open up Visual Studio then `Create New Project -> Class Library`
 
 Next it will ask for your Project Name, input the name you wish mod to be. **This will also be the name of the file you get upon building the code, so choose wisely its annoying to change**
 
-Click `next ->` and then under `Framework` click the dropdown and select `.NET Standard 2.0 -> Create`
+Click `Next` and then under `Framework` click the dropdown and select `.NET Standard 2.0 -> Create`
 you should get an empty project with a simple `Class1` file, go ahead and right click `Class1.cs` on the right side under the solution explorer and click `Delete`
 
 ![](https://i.imgur.com/ehYBJt4.png)
