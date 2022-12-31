@@ -144,7 +144,7 @@ Next we're going to want to make a folder for our AssetBundles to be exported in
 ![](https://i.imgur.com/Wze8nJK.png)
 
 Navigate back to the folder where you placed your `Bundler.cs` file. 
-Right click in said folder, and click `create->Assembly Definition` and then name it whatever you want.
+Right click in said folder, and click `create->Assembly Definition` and then name it what you want your mod to be named.
 Once you've done this, you should have a new button under the `Assets` bar on the top, at the very bottom `Build AssetBundles`, 
 **Don't bother clicking this just yet, because we need to assign the object we want to actually want to bundle first**
 
@@ -198,7 +198,7 @@ First open up Visual Studio then `Create New Project -> Class Library`
 
 ![](https://i.imgur.com/CUhmatA.png)
 
-Next it will ask for your Project Name, input the name you wish mod to be. **This will also be the name of the file you get upon building the code, so choose wisely its annoying to change**
+Next it will ask for your Project Name, input the name you wish mod to be. Earlier we created an Assembly Definition, naming it to be the exact same will be useful later on when creating custom scripts. **This will also be the name of the file you get upon building the code, so choose wisely its annoying to change**
 
 Click `Next` and then under `Framework` click the dropdown and select `.NET Standard 2.0 -> Create`
 you should get an empty project with a simple `Class1` file, go ahead and right click `Class1.cs` on the right side under the solution explorer and click `Delete`
