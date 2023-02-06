@@ -22,12 +22,19 @@ Firstly, if you haven't please download AssetRipper from [here](https://github.c
 Secondly, Extract the content into a folder where-ever you wish. Double click AssetRipper.exe and launch the program. 
 
 You should see a list of settings, they may not be identical to mine as updates will change things around. The only setting we need to change is _Script Export Format_ from whatever setting it is on to **Dll Export Without Renaming** to look like what is shown below.
+
+
 ![image](https://user-images.githubusercontent.com/75949804/217094714-5aba43ee-e0b0-4f02-9917-b3a1455a7308.png)
 
 The next step is to click File -> Open File
+
+
 ![image](https://user-images.githubusercontent.com/75949804/217095118-417422c7-5ebf-42d1-aef9-c9ec913efccb.png)
+
+
 Then Navigate to your TABS Game directory and select `TotallyAccurateBattleSimulator.exe`
 After doing so it will take a moment to setup before showing a screen like such: 
+
 
 ![image](https://user-images.githubusercontent.com/75949804/217095623-3bb2dc92-f7ca-4eef-977f-3b496034fb43.png)
 
@@ -38,12 +45,18 @@ Once its finished exporting you need to navigate through the folders `TotallyAcc
 To get to your Mod Unity Project's folder you can open Unity Hub click the three dots next to your mod project and click `show in explorer` navigate through the folder that opens up, and then again into Assets. For me its `TABS Modding Essentials\Assets`, but it will be based on the name of your project. 
 
 In the folder should be the folders you've made from this guide. (It may not looking exactly the same as mine). 
+
+
 ![image](https://user-images.githubusercontent.com/75949804/217098191-ced545f4-9f0d-4217-9fc0-c310627925be.png)
 
 From here you can move the assets from `TotallyAccurateBattleSimulator->ExportedProject->Assets` (which look like this)
+
+
 ![image](https://user-images.githubusercontent.com/75949804/217098702-87fea302-c9e5-4a85-a4e7-518de233b9ff.png)
 
 Into this folder `TABS Modding Essentials\Assets` (again name is based on what you named yours) with the other folders that look like this. 
+
+
 ![image](https://user-images.githubusercontent.com/75949804/217098191-ced545f4-9f0d-4217-9fc0-c310627925be.png)
 
 This will likely take a while to load. If it asks to replace files, do so. Once it has finished you may open your mod's unity project. This may take some time to load as it takes in the large amount of assets it just gained.
