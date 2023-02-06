@@ -1,4 +1,4 @@
-# Arargd's TME Guide Part 2 **WIP!!!**
+# Arargd's TME Guide Part 2 **((WIP!!!))**
 
 In this guide I will be showing some very useful tools for content creation, as well as teaching creation of several types of content found in TABS. Included will be components that are vital for them, variables that are handy, and any other useful information.
 
