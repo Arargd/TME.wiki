@@ -59,9 +59,12 @@ Into this folder `TABS Modding Essentials\Assets` (again name is based on what y
 
 ![image](https://user-images.githubusercontent.com/75949804/217098191-ced545f4-9f0d-4217-9fc0-c310627925be.png)
 
-This will likely take a while to load. If it asks to replace files, do so. Once it has finished you may open your mod's unity project. This may take some time to load as it takes in the large amount of assets it just gained.
+This will likely take a while to load. If it asks to replace files, do so. Once it has finished you may open your mod's unity project. This will take some time to load as it takes in the large amount of assets it just gained.
 
+Once the project is opened, open the `PrefabInstance` folder and select a prefab that has a weapon or something in it like the AA-12. If it has scripts active with values on the right with no compile errors or other issues. Then you have sucessfully imported the assets! 
+![image](https://user-images.githubusercontent.com/75949804/217103392-e5f1f496-d80e-4575-a987-f069b81015a6.png)
 
+This folder will contain all of our weapons, props, abilities, unit bases, and more. Feel free to explore the assets. The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
 
 # Section 3: Content Creation
 
