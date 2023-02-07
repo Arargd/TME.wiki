@@ -131,12 +131,55 @@ I name this unit whatever I want it to be called, for this example I just say Co
 
 ![image](https://user-images.githubusercontent.com/75949804/217303947-6bc4911a-77f1-4234-9177-b7d4718d3304.png)
 
-The rest is up to setting options. I won't include every possible option in this list, but rather a select few that are very important.
+The rest is up to setting options. I won't include every possible option in this list, but rather a select few that are very important. This is mostly because there are a lot of unused, worthless, or rarely used options under the unitblueprint. 
 
 Under `Entity` is `Sprite Icon` which will be your unit's Icon. You can select the dot on the right and change it to whichever icon you want, or even your own custom ones.
 
 `Unit Base` has a prefab in which you can change to have a different Unit Base, be sure to look at the database to know what prefab to set.
 
+`Right Weapon` and `Left Weapon` allow you to set the weapons based off of a prefab. Basically the Weapons_VB weapons we searched for, are placed here. As well as any custom weapon you may make.
+
+`Holdining With Two Hands` is a checkbox when checked tells the unit to hold the `Right Weapon` object with both hands.
+
+`Objects To Spawn As Children`, even though a weird name, is actually where abilities are placed. When clicked it has an option called `Size` you change this value to the number of Abilities you wish the unit to have. You will then get new `Element` options which allow you to select the ability prefab to use.
+
+`Riders` has a `Size` option, lets you add an amount of riders. Certain unit bases such as the tank base has 3 rider slots and can have 3 riders. 
+
+`Props_primary` contains all of our Unit's props/clothing. Using the peasant template we duplicated we have the peasant's clothing already set here, and can be changed to whatever props we like.
+
+
+Once we've set all the settings we want to set on our Unit we will now do a similar process and create a faction for the unit to be in.
+
+Navigate to `MonoBehaviour` search `Tribal`, click the `MonoBehaviour` button so its local to this folder. 
+
+ 
+![image](https://user-images.githubusercontent.com/75949804/217316466-5d906e01-cdc7-4657-8ebd-c3cf08783fd9.png)
+
+
+Create a duplicate, drag it back to our modded folder. Rename the file. Click `Entity` and `Guid` under it. Set our `Name` to the name we want. Change the `Id` to a custom one. This is the same basic process that can be applied to pretty much every asset in game, such as units, factions, weapons, abilities, and more. 
+
+The Options unique to the Faction asset is that we can change our `Faction Color` at the bottom and, by clicking `Units` we can assign what Units are in the faction. I set my `Size` to 1 for my custom unit and set `Element 0` to it. 
+
+![image](https://user-images.githubusercontent.com/75949804/217319272-a6b5bd76-1022-4af7-9565-4eee3a0eeed1.png)
+
+
+From here we want to make sure both your Units and Faction you made have an assetbundle marked at the bottom. 
+
+
+![image](https://user-images.githubusercontent.com/75949804/217317712-5876b582-b5fb-4ba3-b10f-2d69701072bf.png)
+
+We can from here go to `Assets->Build AssetBundles`.
+
+You may notice it taking a while to build and a much larger assetbundle file. When working with these extracted assets, anything they reference can quickly become part of your bundle unnecessarily. You will want to make duplicates of any vanilla assets you use, and on things such as Weapons for instance you want to make sure you set any Faction to either your own modded ones or to `None` to avoid unnecessarily bundling base-game assets.
+
+![image](https://user-images.githubusercontent.com/75949804/217320044-964372c8-dc6b-4fa4-ae51-c0df6db5d6ac.png)
+
+It is also important to note, that although unlikely, I would not advise distributing any vanilla assets even in your bundles as Landfall could potentially take legal action against you. This is why I made a guide for ripping your own assets rather than me giving you a project with all of them in it. 
+
+Once you've built your AssetBundles however you want to drag them to your `TMEBundles` folder in `BepInEx->Plugins` like you did in Part 1. 
+Now when you launch the game with your mod you will see your custom faction and unit in your faction list. 
+
+Congratulations you're now able to make your own custom unit/factions. You can even apply the same basic fundamentals to most everything in the project such as weapons, abilities, and more. By duplicating, setting their name and id, and adding them to units or merely bundling them independently. 
 
 
 
