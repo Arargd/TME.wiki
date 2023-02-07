@@ -228,4 +228,4 @@ UnityExplorer also has many other uses to understanding how the game runs, and m
 Part 3 can be found [here](https://github.com/Arargd/TME/wiki/Part-3:-Custom-Scripting!) and will cover custom scripting!
 
 
-If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
+If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord.
