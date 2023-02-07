@@ -156,7 +156,7 @@ Navigate to `MonoBehaviour` search `Tribal`, click the `MonoBehaviour` button so
 ![image](https://user-images.githubusercontent.com/75949804/217316466-5d906e01-cdc7-4657-8ebd-c3cf08783fd9.png)
 
 
-Create a duplicate, drag it back to our modded folder. Rename the file. Click `Entity` and `Guid` under it. Set our `Name` to the name we want. Change the `Id` to a custom one. This is the same basic process that can be applied to pretty much every asset in game, such as units, factions, weapons, abilities, and more. 
+Create a duplicate, drag it back to our modded folder. Rename the file. Click `Entity` and `Guid` under it. Set our `Name` to the name we want. Change the `Id` to a custom one. Also change `Mod Id` to `-2` This is the same basic process that can be applied to pretty much every asset in game, such as units, factions, weapons, abilities, and more. 
 
 The Options unique to the Faction asset is that we can change our `Faction Color` at the bottom and, by clicking `Units` we can assign what Units are in the faction. I set my `Size` to 1 for my custom unit and set `Element 0` to it. 
 
