@@ -1,16 +1,15 @@
-# Arargd's TME Guide Part 2 **((WIP!!!))**
+# Arargd's TME Guide Part 2
 
 In this guide I will be showing some very useful tools for content creation, as well as teaching creation of several types of content found in TABS. Included will be components that are vital for them, variables that are handy, and any other useful information.
 
 Below are the resources that I will be using in this guide, I will explain why I use them and what their purpose is more in-depth later on in the guide.
 
 **Resources used in this guide**
-1. UnityExplorer, runtime version of the UnityEditor. Useful for seeing the effects of setting changes in real-time.
-2. [AssetRipper](https://github.com/AssetRipper), for turning the TABS game into a UnityEditor project. Contains lots of useful references, and much more.
+1. [AssetRipper](https://github.com/AssetRipper), for turning the TABS game into a UnityEditor project. Contains lots of useful references, and much more.
+2. [UnityExplorer](https://github.com/sinai-dev/UnityExplorer), runtime version of the UnityEditor. Useful for seeing the effects of setting changes in real-time.
 
-# Section 1: Using UnityExplorer
 
-# Section 2: Using AssetRipper
+# Section 1: Using AssetRipper
 AssetRipper is an essential when using this guide to create various things. 
 1. To make custom units you'll need assets extracted from AssetRipper as units are dependent on them. 
 2. AssetRipper will let you view/edit/duplicate every single asset/ability/map/clothing/weapon/unit in the Unity Editor directly.
@@ -94,7 +93,7 @@ Once we've done this, the result will be close not but not 1:1 to with the game'
 
 The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
 
-# Section 3: Content Creation in the Project
+# Section 2: Content Creation in the Project
 
 Now that you've exported all the assets over into your project. We can get to the real meat of making TABS mods. It's been a long journey, but this work lets you play with all of these assets quite easily. 
 
@@ -185,3 +184,42 @@ Congratulations you're now able to make your own custom unit/factions. You can e
 ## **Sub-Section C: Useful Settings**
 
 This section will be eventually set with a list of useful settings similar to that provided for the Making Units/Factions section, but most objects you will work with. For now, I recommend you look at the existing assets and figure out how they're laid out and duplicate them to make your own content. This is basically what the more advanced modders do anyways, but a general guide of whats useful will be added here at some point. 
+
+# Section 3: Using UnityExplorer
+
+UnityExplorer is helpful for multiple developer reasons, but we will be focusing on its ability to make quick changes to our custom content. By utilizing this we can figure out what settings to put on our weapons much faster. 
+
+First we need to download UnityExplorer from [here](https://github.com/sinai-dev/UnityExplorer/releases/). You will notice a load of options, but we want the one named `UnityExplorer.BepInEx5.Mono.zip` as its for BepInEx 5, which is what we use in TABS. Open the zip and each folder until you come across 2 .dll files. We want to place these in our game's directory under `Totally Accurate Battle Simulator\BepInEx\plugins` as if it were a mod. 
+
+When we launch the game we should get several menus like such 
+
+![image](https://user-images.githubusercontent.com/75949804/217326525-8307a33e-ba39-4019-aec7-d15fc0a7745a.png)
+
+To use these menus I recommend pressing ESC while in-game (bringing the settings menu up) to avoid placing and moving the camera around constantly. 
+
+Now navigate on the Object Explorer tab and click `Object Search` button, from here search in the name of the weapon we want (this is the same name as the one in your Unity Project), for me its DarkKingSword. Firstly, I avoid the ones that have (Clone) in the name as these wont work. Once I find the one without it I then select the one that has `UnityEngine.GameObject` as its parenthesis. 
+
+
+![image](https://user-images.githubusercontent.com/75949804/217328915-a63cb4a1-91ec-46de-90eb-ed58c9f07f64.png)
+
+
+It opens up a new menu `Inspector` with the DarkKingSword selected. For this example I merely changed the Scale option to 5 5 5. 
+
+![image](https://user-images.githubusercontent.com/75949804/217329081-c6057bf0-eb44-4820-8973-047d77d12228.png)
+
+I then press `F7` to minimize UnityExplorer, and spawn a unit that uses the DarkKingSword. The size is now 5x larger. 
+
+![image](https://user-images.githubusercontent.com/75949804/217329355-f1fcd917-5d57-4a3e-bbe7-116852a8d3f5.png)
+
+If I press F7 and change the scale back to 1.2 1.2 1.2, I will then need to respawn the unit and the weapon scales back to that size.
+In that same menu if I select the script `CollisionWeapon`
+
+![image](https://user-images.githubusercontent.com/75949804/217330041-197e35df-e034-48ca-8e39-99fa7fed5e3f.png)
+
+It will pop up a menu of all the options under the script. If I change the `damage` float from 300 to 1000 and click `Apply` the weapon will now do 1000 damage on hit instead of 300.
+
+![image](https://user-images.githubusercontent.com/75949804/217330414-6b11dccf-ef10-4052-ae30-3f25a6ea1e86.png)
+
+If you look in your project at your custom weapon, you will see a similar script called `Collision Weapon` and it will have similar values. When modding you can search your weapon using UnityExplorer change the values and see the changes on the weapon instantly. You will however once you have found the values you like have to set them again on the weapon in your project. Basically UnityExplorer doesn't save any of these settings and they will be erased when the game is launched again. So if I wanted to see how well different balances or damages or sizes worked in-game, this is a way to do so quickly, but be sure to actually set them in the Unity Project. 
+
+UnityExplorer also has many other uses to understanding how the game runs, and more. Feel free to explore all the things you can edit. 
