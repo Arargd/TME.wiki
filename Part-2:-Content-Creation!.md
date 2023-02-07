@@ -223,3 +223,9 @@ It will pop up a menu of all the options under the script. If I change the `dama
 If you look in your project at your custom weapon, you will see a similar script called `Collision Weapon` and it will have similar values. When modding you can search your weapon using UnityExplorer change the values and see the changes on the weapon instantly. You will however once you have found the values you like have to set them again on the weapon in your project. Basically UnityExplorer doesn't save any of these settings and they will be erased when the game is launched again. So if I wanted to see how well different balances or damages or sizes worked in-game, this is a way to do so quickly, but be sure to actually set them in the Unity Project. 
 
 UnityExplorer also has many other uses to understanding how the game runs, and more. Feel free to explore all the things you can edit. 
+
+# The End (of Part 2)
+Part 3 can be found [here](https://github.com/Arargd/TME/wiki/Part-3:-Custom-Scripting!) and will cover custom scripting!
+
+
+If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
