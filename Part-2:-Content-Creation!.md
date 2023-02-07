@@ -64,16 +64,19 @@ This will likely take a while to load. If it asks to replace files, do so. Once 
 Once the project is opened, open the `PrefabInstance` folder and select a prefab that has a weapon or something in it like the AA-12. If it has scripts active with values on the right with no compile errors or other issues. Then you have sucessfully imported the assets! 
 ![image](https://user-images.githubusercontent.com/75949804/217103392-e5f1f496-d80e-4575-a987-f069b81015a6.png)
 
-This folder will contain all of our weapons, props, abilities, unit bases, and more. Feel free to explore the assets. The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
+This folder will contain all of our weapons, props, abilities, unit bases, and more. Feel free to explore the assets.
 
-# Section 3: Content Creation
+There are of course a few errors naturally in the exported assets, but for now we will only need to fix the materials by assigning working shaders. We export the project with dummy shaders to avoid having to deal with the broken decompiled shaders. This however leads to some colors being wrong or not working. 
 
-## **Sub-Section A: Melee Weapons**
+First we will go to our Materials folder, select all of these red and blue materials at the very top. 
+https://i.imgur.com/wW5MkE7.png
 
-## **Sub-Section B: Ranged Weapons / Projectiles**
+ The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
 
-## **Sub-Section C: Combat Moves / Abilities**
+# Section 3: Content Creation in the Project
 
-## **Sub-Section D: Clothing**
+Now that you've exported all the assets over into your project. We can get to the real meat of making TABS mods. It's been a long journey, but this work lets you play with all of these assets quite easily. 
 
-## **Sub-Section E: Unit-bases**
+## **Sub-Section A: Making Units/Factions**
+
+To begin with, we will want to make our own custom units/factions
