@@ -278,6 +278,8 @@ One of the main features `quickboot`, which is togglable in `Main.cs` by accessi
 
 Another feature, `hotbundles`, which is also toggable in `Main.cs` from `TME.hotbundles` makes it so you can keep the game open as you replace or update your Assetbundles. After replacing the file in `TMEBundles` while in game you can press `F9` and it will update the assets to have the changes. However, you will need to respawn units holding said objects, and this breaks the Unit Creator until you restart the game. It also recommended to set this value is set to false when you publish the final mod, as it is also a development/debug feature only meant for use during development.
 
-# The End!
+# The End (of Part 1)!
 And so, now you've gone from `Nothing -> Loading Custom Content! `
+For the Next Part head [here](https://github.com/Arargd/TME/wiki/Part-2:-Content-Creation!)
+
 If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
