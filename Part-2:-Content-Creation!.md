@@ -182,4 +182,6 @@ Now when you launch the game with your mod you will see your custom faction and 
 Congratulations you're now able to make your own custom unit/factions. You can even apply the same basic fundamentals to most everything in the project such as weapons, abilities, and more. By duplicating, setting their name and id, and adding them to units or merely bundling them independently. 
 
 
+## **Sub-Section C: Useful Settings**
 
+This section will be eventually set with a list of useful settings similar to that provided for the Making Units/Factions section, but most objects you will work with. For now, I recommend you look at the existing assets and figure out how they're laid out and duplicate them to make your own content. This is basically what the more advanced modders do anyways, but a general guide of whats useful will be added here at some point. 
