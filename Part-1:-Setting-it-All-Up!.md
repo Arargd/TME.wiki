@@ -280,6 +280,8 @@ Another feature, `hotbundles`, which is also toggable in `Main.cs` from `TME.hot
 
 # The End (of Part 1)!
 And so, now you've gone from `Nothing -> Loading Custom Content! `
+
+The next part will add the entirety of the game to your project to play with, and other useful things!
 For the Next Part head [here](https://github.com/Arargd/TME/wiki/Part-2:-Content-Creation!)
 
 If you have any questions, or need help feel free to ask on the [The TABS Mod Center](https://discord.gg/RUM5pKUe9K) discord. Thanks to BD & Terren for providing the sample asset, and for helping with some code issues.
