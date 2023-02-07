@@ -69,14 +69,74 @@ This folder will contain all of our weapons, props, abilities, unit bases, and m
 There are of course a few errors naturally in the exported assets, but for now we will only need to fix the materials by assigning working shaders. We export the project with dummy shaders to avoid having to deal with the broken decompiled shaders. This however leads to some colors being wrong or not working. 
 
 First we will go to our Materials folder, select all of these red and blue materials at the very top. 
-https://i.imgur.com/wW5MkE7.png
+![image](https://i.imgur.com/wW5MkE7.png)
 
- The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
+We will then go to our right pane with all 31 materials selected and click on the shader button, type in `standard` and select the option that says `Standard (Standard)`
+
+
+![image](https://user-images.githubusercontent.com/75949804/217292391-8374443c-950c-4a2d-829e-64d2897f08f8.png)
+
+Secondly we need to fix a specific material used throughout the project named `SimpleVertColor` and `SimpleVertColorUnit`. 
+Typing in Simple into our search bar in the center will pop up 4 materials that we can all set shaders to fix. 
+
+![image](https://user-images.githubusercontent.com/75949804/217293907-5a27e51c-6eca-4850-bb8f-84ae80f6ec2e.png)
+
+We can select all 4 materials here and again set the shaders, however this time if we set them to Standard they would only be white. To fix this we set them to another shader navigated from `Particles -> Standard Surface` 
+
+![image](https://user-images.githubusercontent.com/75949804/217294347-c4e36552-c322-4028-aa3c-a752923b4042.png)
+
+The final step is that we want to set the settings of 4 materials we just set. By default they have their smoothness at `0.5`, but we need to set that back to `0` or else objects that use this material will be weirdly glossy.
+
+![image](https://user-images.githubusercontent.com/75949804/217294990-76faa15c-14cf-4c17-a4a9-cef27c183bec.png)
+
+Once we've done this, the result will be close not but not 1:1 to with the game's material. You will have to export the decompiled shader of SimpleVertexColor and others to get 1:1. There will be sections of specific shaders not properly functioning such as water that will very noticeably be different. You can use AssetRipper as a way to attempt to export properly decompiled shaders, however it doesn't work all of the time and could cause errors and such. For this reason we export with dummy shaders just to get a working result, however you can experiment and export decompiled shaders and replace the dummy ones to fill in those holes. Water and SimpleVertexColor for instance mostly work decompiled and will give you much better results than the dummy shaders.
+
+
+The next section will go more in detail about how to utilize these new found assets to make your own custom unit with other custom items!
 
 # Section 3: Content Creation in the Project
 
 Now that you've exported all the assets over into your project. We can get to the real meat of making TABS mods. It's been a long journey, but this work lets you play with all of these assets quite easily. 
 
-## **Sub-Section A: Making Units/Factions**
+I suggest for starters before we get into making things that you allocate a folder for all of your modded assets. Using the exported assets created a boat load of folders and it will be confusing to find stuff if you don't have a good place. I personally will be using the TABSModdingEssentials folder, but feel free to make/rename or whatever you want to get a place to work with your own content. 
 
-To begin with, we will want to make our own custom units/factions
+
+## **Sub-Section A: Finding Things**
+
+To find things easiest, we will first merely use the database that contains a large portion of the game's assets. This is organized in a decent enough fashion that you can figure out naming schemes to search in our search bar. 
+
+First we must navigate to `Resources`, this will likely lag your project and take a while to load. Once it has loaded however, we can select `Landfall Unit Database` which should look like the below image on the right pane. 
+
+
+![image](https://user-images.githubusercontent.com/75949804/217308419-762e32aa-b010-4715-884e-0379f637e6ef.png)
+
+
+Here we can click the arrows and find all of our goody assets. I recommend selecting the `Landfall Unit Database`, pressing `Ctrl + D` (or mac equivalent) and duplicating it. I would then place this in your dedicated folder or another folder away from Resources so that you can access it without a long load time. 
+
+This database is very useful for figuring out the naming schemes of things and finding things. For instance most weapons end in `Weapons_VB`. So if we type in `Weapons_VB` into our search bar (you can select the `In Assets` button if its not selected) you will see most if not all of the game's weapons. Visually seeing them in alphabetical order is the best way to sort through them, so I recommend once you know how things are named that you search for them. 
+
+![image](https://user-images.githubusercontent.com/75949804/217308586-a2c6c618-bbb0-414b-a5bf-858735e23beb.png)
+
+
+
+## **Sub-Section B: Making Units/Factions**
+
+To begin content work, we will want to make our own custom units/factions. To do that we're going to want to duplicate an existing asset to make a base template to work from. First we will navigate to our `MonoBehaviour` folder which contains all of the units/factions in the game. This may take a minute to load as there are a lot in this folder. We're going to type in `Peasant` into our search bar, select the button that says "MonoBehaviour" (this limits the search to the `MonoBehaviour` folder be sure to set back to `In Assets` later), and finally we can select our Peasant unit asset.
+
+
+While we have this asset selected we can press `Ctrl + D` (or MAC equivalent) to duplicate the asset and you will see a file called `Peasant 1`. We can now drag this new file into our modded content folder, or whichever you like. This will serve as our base for our units. I rename mine to TemplateUnit so that I know what this file is for. I also once again press `Ctrl + D` on my TemplateUnit to make a new duplicate unit that I actually want to use in my mod. Leaving TemplateUnit itself unchanged so that I may use it as a base reference later on. 
+
+I name this unit whatever I want it to be called, for this example I just say CoolUnit and select it. You will see on the right pane a lot of options. First and most important we will want to change our names and ids for this unit, these can be accessed by clicking on the option named `Entity` with an arrow next to it. I will also click the one named `Guid`. In the new `Name` field I set the name I wish to be displayed. I also change the `ID` field to a completely new number or else it will cause big conflict issues. Be sure that the ID you set is not too large or will default to `2147483647` which is the max number available and will likely cause issues. 
+
+
+![image](https://user-images.githubusercontent.com/75949804/217303947-6bc4911a-77f1-4234-9177-b7d4718d3304.png)
+
+The rest is up to setting options. I won't include every possible option in this list, but rather a select few that are very important.
+
+Under `Entity` is `Sprite Icon` which will be your unit's Icon. You can select the dot on the right and change it to whichever icon you want, or even your own custom ones.
+
+`Unit Base` has a prefab in which you can change to have a different Unit Base, be sure to look at the database to know what prefab to set.
+
+
+
+
