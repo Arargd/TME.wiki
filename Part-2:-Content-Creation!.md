@@ -104,7 +104,7 @@ I suggest for starters before we get into making things that you allocate a fold
 
 To find things easiest, we will first merely use the database that contains a large portion of the game's assets. This is organized in a decent enough fashion that you can figure out naming schemes to search in our search bar. 
 
-First we must navigate to `Resources`, this will likely lag your project and take a while to load. Once it has loaded however, we can select `Landfall Unit Database` which should look like the below image on the right pane. 
+First we must navigate to the `Resources` folder, this will likely lag your project and take a while to load. Once it has loaded however, we can select `Landfall Unit Database` which should look like the below image on the right pane. 
 
 
 ![image](https://user-images.githubusercontent.com/75949804/217308419-762e32aa-b010-4715-884e-0379f637e6ef.png)
